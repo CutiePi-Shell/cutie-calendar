@@ -1,0 +1,12 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.2
+Type=Application
+Name=Calendar
+Exec=/usr/bin/cutie-calendar
+TryExec=/usr/bin/cutie-calendar
+Icon=cutie-calendar
+Terminal=false
+StartupNotify=false
+Comment=Monthly calendar with per-date notes for Cutie Shell
+Categories=Office;Calendar;
